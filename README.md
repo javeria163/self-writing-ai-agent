@@ -2,6 +2,12 @@
 
 An autonomous coding agent that writes, tests, fixes, and ships code by itself — a mini version of Devin AI / GitHub Copilot Workspace.
 
+## 📸 Screenshots
+
+![Benchmark Stats](screenshot1.png)
+
+![All Tasks Passed](screenshot2.png)
+
 ## 🏆 Benchmark Results
 - ✅ Passed: 20/20 tasks
 - 📈 Pass Rate: 100%
